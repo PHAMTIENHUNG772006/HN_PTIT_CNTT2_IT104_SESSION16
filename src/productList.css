@@ -1,0 +1,157 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: orange;
+    padding: 25px;
+}
+.listLink{
+    display: flex;
+    gap: 25px;
+}
+.iconShop{
+    font-size: 18px;
+    color: aqua;
+}
+.icon{
+    display: flex;
+}
+
+.numberProductBuy{
+    background-color: red;
+    padding: 0 5px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+a{
+    color: #ffff;
+}
+/* Card */
+.listProduct{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px;
+}
+
+ .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+      width: 438px;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      background: #fff;
+    }
+
+    .card-body {
+      padding: 15px;
+      text-align: center;
+      flex-grow: 1;
+    }
+
+    .card-body h3 {
+      font-size: 16px;
+      margin: 10px 0;
+      color: #333;
+      min-height: 40px;
+    }
+
+    .price {
+      font-size: 15px;
+      font-weight: bold;
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .card-footer {
+      padding: 10px;
+      text-align: center;
+      border-top: 1px solid #eee;
+    }
+
+    .btn {
+      display: flex;
+      background: #3a93f1;
+      color: white;
+      justify-content: center;
+      gap: 10px;
+    }
+    .btn h6{
+        transform: translateY(3px);
+    }
+    .btn:hover {
+      background: #1f7ce0;
+      color: #fff;
+    }
+    .nameProduct{
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .Cart{
+        width: 400px;
+        height: 400px;
+        background-color: #0e0d0d;
+        position: absolute;
+        bottom: 0;
+        right: 35px;
+        top: 45px;
+        border-radius: 25px;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .nameCard{
+        color: #ffff;
+    }
+    hr{
+        color: #fff ;
+        border: none;
+        height: 3px;
+        background-color: #ffffff;
+    }
+.total-money{
+    color: #ffff;
+}
+
+.listCart{
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.changeQuantity{
+  display: flex;
+  gap: 7px;
+}
+.changeQuantity button{
+  border-radius: 7px;
+  border: 1px solid #fff;
+  background-color: #0000;
+  height: 30px;
+}
+
+.cart{
+  width: 100%;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+}
+.cart-img{
+  border-radius: 50%;
+  padding: 3px;
+  border: 1px solid #ffff;
+}
+    
